@@ -63,24 +63,28 @@ Start the Vite development server:
 npm run dev
 ```
 
+### Build & Sync
+
+Build the application, check TypeScript types, and sync the generated build with the Android project:
+
+```bash
+npm run sync
+```
+
+This script executes the following commands sequentially:
+
+```bash
+vue-tsc -b
+vite build
+cap sync android
+```
+
 ### Android
 
 Add the Android platform if it is not already configured:
 
 ```bash
 npx cap add android
-```
-
-Build the web application:
-
-```bash
-npm run build
-```
-
-Sync the web build with the Android project:
-
-```bash
-npx cap sync android
 ```
 
 Open the Android project in Android Studio:
