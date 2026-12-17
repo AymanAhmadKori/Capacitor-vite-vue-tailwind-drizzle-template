@@ -40,7 +40,7 @@ Make sure you have the following installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Capacitor-vite-vue-tailwind-drizzle-template.git
+git clone https://github.com/AymanAhmadKori/Capacitor-vite-vue-tailwind-drizzle-template.git
 ```
 
 Navigate to the project directory:
